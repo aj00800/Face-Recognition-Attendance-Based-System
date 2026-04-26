@@ -1,0 +1,14 @@
+# Core
+opencv-python>=4.8.0
+numpy
+Pillow
+
+# Web
+Flask
+
+# Progress
+tqdm
+
+# Face recognition backend
+# - Default backend on new Python versions (e.g., 3.14): OpenCV YuNet + SFace (model download handled by scripts/download_models.py)
+# - Optional: InsightFace (ArcFace) + onnxruntime can be installed separately when wheels are available for your Python
